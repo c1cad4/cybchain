@@ -1,0 +1,11 @@
+{
+  "upstream": "c1cad4/CybOS-demo",
+  "base_commit": "dddcd76d76bf1f8d26b07e3a761908bc1ea7966b",
+  "note": "Includes locally verified fixes authorized during cloud setup. Files now maintained in this repository.",
+  "files": [
+    {
+      "source": "src/oracle/mod.rs",
+      "sha256": "4a14efc62fdb9fe28e1caad7a58068022ff02d35d2ef3db066cf173a0e65f2af"
+    }
+  ]
+}
